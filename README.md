@@ -1,5 +1,5 @@
 
-# 🌱 Agrovers - AI-Powered Soil Testing Assistant
+# Agrovers: soil testing guidance for farmers
 An intelligent conversational assistant that helps Indian farmers test their soil at home using simple household methods. Built with FastAPI, React, and powered by RAG (Retrieval-Augmented Generation) and multiple LLM providers.
 
 ![Version](https://img.shields.io/badge/version-1.0.0-green)
@@ -7,9 +7,9 @@ An intelligent conversational assistant that helps Indian farmers test their soi
 ![React](https://img.shields.io/badge/react-18.2-blue)
 ![License](https://img.shields.io/badge/license-MIT-green)
 
-## ✨ Features
+## Features
 
-### � Corae Capabilities
+### Core capabilities
 - **Bilingual Support**: Full Hindi and English interface
 - **Voice Interaction**: Speech-to-text input and text-to-speech responses
 - **Smart Wizard**: Step-by-step guided soil testing process
@@ -17,7 +17,7 @@ An intelligent conversational assistant that helps Indian farmers test their soi
 - **Comprehensive Reports**: AI-generated PDF reports with crop and fertilizer recommendations
 - **Multi-LLM Support**: Works with Groq, Gemini, and Ollama
 
-### 🧪 Soil Testing Parameters
+### Soil Testing Parameters
 1. **Farmer Name** - Personalized experience
 2. **Soil Color** - Visual identification
 3. **Moisture Level** - Simple touch test
@@ -27,14 +27,14 @@ An intelligent conversational assistant that helps Indian farmers test their soi
 7. **Earthworm Activity** - Biological health indicator
 8. **Location** - Regional recommendations
 9. **Fertilizer History** - Usage trackin
-### 🤖 AI Features
+### AI Features
 - **Intent Classification**: Understands farmer queries vs direct answers
 - **Confidence Scoring**: Validates answers with confidence thresholds
 - **Helper Mode**: Provides detailed guidance when needed
 - **Smart Validation**: Context-aware answer validation
 - **Report Generation**: 3 specialized AI agents for comprehensive analysis
 
-## 🏗️ Architecture
+## Architecture
 
 ### Backend (FastAPI)
 ```
@@ -85,7 +85,7 @@ frontend/
 └── package.json
 ```
 
-## 🚀 Quick Start
+## Quick Start
 
 ### Prerequisites
 - Python 3.11+
@@ -151,7 +151,7 @@ Frontend runs on: `http://localhost:5173`
 ./start_frontend.sh
 ```
 
-## 🌐 Deployment
+## Deployment
 
 ### Backend (Render)
 1. Push code to GitHub
@@ -174,7 +174,7 @@ See [DEPLOY.md](DEPLOY.md) for detailed instructions.
 
 See [DEPLOY_FRONTEND.md](DEPLOY_FRONTEND.md) for detailed instructions.
 
-## 🔧 Configuration
+## Configuration
 
 ### Backend Environment Variables
 ```env
@@ -197,7 +197,7 @@ VITE_API_BASE_URL=http://localhost:8001
 VITE_API_BASE_URL=https://your-backend.onrender.com
 ```
 
-## 📚 API Documentation
+## API Documentation
 
 ### Start Session
 ```http
@@ -231,7 +231,7 @@ GET /api/reports/download/{session_id}/pdf?language=hi
 
 Full API docs: `http://localhost:8001/docs` (when backend is running)
 
-## 🎨 Tech Stack
+## Tech Stack
 
 ### Backend
 - **Framework**: FastAPI
@@ -250,7 +250,7 @@ Full API docs: `http://localhost:8001/docs` (when backend is running)
 - **PDF Generation**: jsPDF
 - **Build Tool**: Vite
 
-## 🧠 How It Works
+## How It Works
 
 ### 1. Session Flow
 ```
@@ -272,7 +272,7 @@ Three specialized AI agents work in parallel:
 2. **Crop Recommendation Agent**: Suggests suitable crops
 3. **Fertilizer Agent**: Recommends fertilizers and practices
 
-## 🎯 Key Features Explained
+## Key Features Explained
 
 ### RAG (Retrieval-Augmented Generation)
 - Knowledge base stored as markdown files
@@ -296,7 +296,7 @@ Three specialized AI agents work in parallel:
 - Context-aware validation
 - Confidence scoring
 
-## 📊 Performance
+## Performance
 
 ### Backend
 - **Response Time**: <2s for text, <5s for voice
@@ -308,7 +308,7 @@ Three specialized AI agents work in parallel:
 - **Load Time**: <2s on 3G
 - **Lighthouse Score**: 90+ (Performance, Accessibility)
 
-## 🔒 Security
+## Security
 
 - **CORS**: Configured for production domains
 - **API Keys**: Environment variables only
@@ -316,7 +316,7 @@ Three specialized AI agents work in parallel:
 - **Session Management**: Time-based expiration
 - **Audio Data**: Not stored permanently
 
-## 🐛 Troubleshooting
+## Troubleshooting
 
 ### Backend won't start
 ```bash
@@ -350,7 +350,7 @@ cat frontend/.env.development
 - Use HTTPS in production
 - Test with different browser
 
-## 🤝 Contributing
+## Contributing
 
 Contributions welcome! Please:
 1. Fork the repository
@@ -358,27 +358,27 @@ Contributions welcome! Please:
 3. Make your changes
 4. Submit a pull request
 
-## 📝 License
+## License
 
 MIT License - see [LICENSE](LICENSE) file
 
-## 👥 Team
+## Team
 
 Built with ❤️ by the Agrovers team
 
-## 🙏 Acknowledgments
+## Acknowledgments
 
 - Knowledge base content from agricultural experts
 - LLM providers: Groq, Google, Ollama
 - Open source community
 
-## 📞 Support
+## Support
 
 - **Issues**: [GitHub Issues](https://github.com/YOUR_USERNAME/agrovers/issues)
 - **Docs**: See `/docs` folder
 - **Email**: support@agrovers.com
 
-## 🗺️ Roadmap
+## Roadmap
 
 - [ ] Mobile app (React Native)
 - [ ] Offline mode (PWA)

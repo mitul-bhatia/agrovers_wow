@@ -98,8 +98,8 @@ export default function FinalCTA({ onGetStarted }: FinalCTAProps) {
                     🌾
                   </div>
                   <div className="text-white">
-                    <div className="text-3xl font-bold">5000+</div>
-                    <div className="text-green-100">Reports Generated</div>
+                    <div className="text-3xl font-bold">3</div>
+                    <div className="text-green-100">Agents Behind Each Report</div>
                   </div>
                 </div>
               </div>

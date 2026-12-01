@@ -28,7 +28,7 @@ export default function Footer() {
           <div>
             <h4 className="font-bold text-lg mb-4">Quick Links</h4>
             <ul className="space-y-3">
-              {['Features', 'How It Works', 'Testimonials', 'About Us'].map(
+              {['Features', 'How It Works', 'About Us'].map(
                 (link) => (
                   <li key={link}>
                     <a

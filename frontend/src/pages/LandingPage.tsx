@@ -4,7 +4,6 @@ import Hero from '../components/landing/Hero';
 import Features from '../components/landing/Features';
 import HowItWorks from '../components/landing/HowItWorks';
 import DemoSection from '../components/landing/DemoSection';
-import Testimonials from '../components/landing/Testimonials';
 import FinalCTA from '../components/landing/FinalCTA';
 import Footer from '../components/landing/Footer';
 
@@ -58,12 +57,6 @@ export default function LandingPage() {
               >
                 How It Works
               </a>
-              <a
-                href="#testimonials"
-                className="text-green-800 hover:text-green-600 transition-colors font-medium"
-              >
-                Testimonials
-              </a>
               <button
                 onClick={handleGetStarted}
                 className="bg-gradient-to-r from-green-600 to-green-700 text-white px-6 py-2.5 rounded-full font-semibold hover:shadow-lg hover:scale-105 transition-all duration-300"
@@ -98,7 +91,6 @@ export default function LandingPage() {
         <Features />
         <HowItWorks />
         <DemoSection />
-        <Testimonials />
         <FinalCTA onGetStarted={handleGetStarted} />
       </main>
 

@@ -109,6 +109,7 @@ SOIL_TYPE_MAPPINGS: Dict[str, Dict[str, str]] = {
     "hi": {
         "चिकनी": "clay",
         "रेतिली": "sandy",
+        "रेतीली": "sandy",
         "दोमट": "loamy",
         "मिट्टी": "loamy",
     }

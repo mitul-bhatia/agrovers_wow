@@ -1,4 +1,4 @@
-# Argovers Soil Assistant - Backend
+# Agrovers Soil Assistant - Backend
 
 FastAPI backend for the soil testing assistant that guides farmers through collecting 8 core soil parameters with RAG-powered help.
 
@@ -373,6 +373,29 @@ backend/
 └── README.md
 ```
 
+## Tests and retrieval evaluation
+
+```bash
+cd backend
+pip install -r requirements.txt
+python -m pytest tests -q
+```
+
+108 tests, and none of them need a network call or an LLM key:
+
+- `tests/test_validators.py` covers the eight answer validators in English and Hindi, the pH number parser, and the help-request detection that keeps "I don't know" out of a stored answer.
+- `tests/test_intent_classifier.py` covers the local fast paths, and what happens when the model replies with nonsense, returns an error, or times out.
+- `tests/test_rag_engine.py` covers retrieval behaviour, plus the labelled eval below, so the hit rate cannot quietly regress.
+
+Retrieval quality is measured against `eval/questions.jsonl`: 24 farmer questions, each labelled with the knowledge base module that should answer it.
+
+```bash
+cd backend
+python ../eval/retrieval_eval.py
+```
+
+On the committed index (484 chunks from 10 documents): hit@1 83.3%, hit@3 95.8%, MRR 0.882. It is a document-level hit rate, and the scoring was tuned on this same 24-question set, so read it as a regression baseline rather than an unbiased estimate.
+
 ## Future Enhancements
 
 - [ ] Redis/PostgreSQL session storage
@@ -380,5 +403,4 @@ backend/
 - [ ] Fine-tuning data collection from interactions
 - [ ] Analytics and logging
 - [ ] Docker containerization
-- [ ] Unit and integration tests
 

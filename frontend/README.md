@@ -1,4 +1,4 @@
-# Argovers Soil Assistant - Frontend
+# Agrovers Soil Assistant - Frontend
 
 React + TypeScript + Vite frontend for the soil testing assistant wizard.
 

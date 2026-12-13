@@ -1,0 +1,24 @@
+{"id": "color-1", "language": "en", "parameter": "color", "question": "How do I check the colour of my soil at home?", "expected_modules": ["color-detection"]}
+{"id": "color-2", "language": "en", "parameter": "color", "question": "What does black soil tell me about my field?", "expected_modules": ["color-detection"]}
+{"id": "color-3", "language": "hi", "parameter": "color", "question": "मिट्टी का रंग कैसे देखें?", "expected_modules": ["color-detection"]}
+{"id": "color-4", "language": "hi", "parameter": "color", "question": "लाल मिट्टी क्या बताती है और उसमें क्या उगाएं?", "expected_modules": ["color-detection"]}
+{"id": "moisture-1", "language": "en", "parameter": "moisture", "question": "How do I test how wet the soil is?", "expected_modules": ["moisture-testing"]}
+{"id": "moisture-2", "language": "en", "parameter": "moisture", "question": "The soil is dry six inches down, what does that mean for irrigation?", "expected_modules": ["moisture-testing"]}
+{"id": "moisture-3", "language": "hi", "parameter": "moisture", "question": "मिट्टी की नमी कैसे जांचें?", "expected_modules": ["moisture-testing"]}
+{"id": "moisture-4", "language": "hi", "parameter": "moisture", "question": "मुट्ठी में मिट्टी दबाने से नमी का क्या पता चलता है?", "expected_modules": ["moisture-testing"]}
+{"id": "smell-1", "language": "en", "parameter": "smell", "question": "What should healthy soil smell like?", "expected_modules": ["smell-testing"]}
+{"id": "smell-2", "language": "en", "parameter": "smell", "question": "My soil smells rotten, what does that mean?", "expected_modules": ["smell-testing"]}
+{"id": "smell-3", "language": "hi", "parameter": "smell", "question": "मिट्टी की गंध कैसे पहचानें?", "expected_modules": ["smell-testing"]}
+{"id": "smell-4", "language": "hi", "parameter": "smell", "question": "मिट्टी से खट्टी गंध आ रही है, क्या करें?", "expected_modules": ["smell-testing"]}
+{"id": "ph-1", "language": "en", "parameter": "ph", "question": "How can I test soil pH at home with vinegar and baking soda?", "expected_modules": ["ph-home-testing"]}
+{"id": "ph-2", "language": "en", "parameter": "ph", "question": "What pH is best for wheat?", "expected_modules": ["ph-home-testing"]}
+{"id": "ph-3", "language": "hi", "parameter": "ph", "question": "घर पर मिट्टी का pH कैसे जांचें?", "expected_modules": ["ph-home-testing"]}
+{"id": "ph-4", "language": "hi", "parameter": "ph", "question": "अम्लीय मिट्टी को कैसे ठीक करें?", "expected_modules": ["ph-home-testing"]}
+{"id": "fertilizer-1", "language": "en", "parameter": "fertilizer_used", "question": "How much urea should I add for wheat?", "expected_modules": ["fertilizer-guide"]}
+{"id": "fertilizer-2", "language": "en", "parameter": "fertilizer_used", "question": "Which fertilizer is best for rice paddy?", "expected_modules": ["fertilizer-guide"]}
+{"id": "fertilizer-3", "language": "hi", "parameter": "fertilizer_used", "question": "गेहूं के लिए कौन सी खाद डालें?", "expected_modules": ["fertilizer-guide"]}
+{"id": "fertilizer-4", "language": "hi", "parameter": "fertilizer_used", "question": "यूरिया कितना डालना चाहिए और कब डालें?", "expected_modules": ["fertilizer-guide"]}
+{"id": "soiltype-1", "language": "en", "parameter": "soil_type", "question": "How do I do the ribbon test to find my soil type?", "expected_modules": ["09-combined"]}
+{"id": "soiltype-2", "language": "en", "parameter": "soil_type", "question": "Is loamy soil good for growing vegetables?", "expected_modules": ["09-combined"]}
+{"id": "soiltype-3", "language": "hi", "parameter": "soil_type", "question": "मिट्टी का प्रकार कैसे पता करें?", "expected_modules": ["09-combined"]}
+{"id": "soiltype-4", "language": "hi", "parameter": "soil_type", "question": "चिकनी मिट्टी में कौन सी फसल उगाएं?", "expected_modules": ["09-combined"]}

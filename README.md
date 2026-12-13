@@ -1,6 +1,16 @@
 
 # Agrovers: soil testing guidance for farmers
-An intelligent conversational assistant that helps Indian farmers test their soil at home using simple household methods. Built with FastAPI, React, and powered by RAG (Retrieval-Augmented Generation) and multiple LLM providers.
+Agrovers is a soil-testing assistant for Indian farmers who cannot send samples to a lab. It asks for what a farmer can check at home (colour, moisture, smell, pH from a simple test, texture, earthworm activity, location, fertiliser history) and turns the answers into crop and fertiliser recommendations in Hindi or English, with a PDF report. Answers are validated before they are stored, so "I don't know" goes to a guided helper instead of becoming a soil reading.
+
+## What is verifiable in this repo
+
+- 484-chunk FAISS index built from 10 knowledge-base documents, committed under `backend/app/data/embeddings`.
+- 3 report agents (soil, crop, fertilizer) in `report_orchestrator.py`.
+- Whisper speech-to-text (local tiny model or Groq) and gTTS with a cache.
+- 3 LLM providers behind one adapter: Groq, Gemini, Ollama.
+- 108 tests over the validators, the intent classifier and retrieval, with no network and no LLM key. CI runs them on every push and pull request.
+- Retrieval, measured on 24 labelled farmer questions in `eval/questions.jsonl`: hit@1 83.3%, hit@3 95.8%, MRR 0.882. The scoring was tuned on that same set, so read it as a regression baseline.
+- 7 API endpoints, and the live health check reports `rag_ready` true.
 
 ![Version](https://img.shields.io/badge/version-1.0.0-green)
 ![Python](https://img.shields.io/badge/python-3.11+-blue)

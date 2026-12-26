@@ -50,21 +50,18 @@ async def set_base_url_middleware(request: Request, call_next):
     response = await call_next(request)
     return response
 
-# Configure CORS - MUST be before routes
-# Allow Vercel and local development
-allowed_origins = [
-    "http://localhost:5173",  # Vite dev server
-    "http://localhost:5174",  # Vite dev server (alt)
-    "http://localhost:3000",  # Alternative dev port
-    "https://*.vercel.app",   # Vercel preview deployments
-    "https://your-app.vercel.app",  # Your production Vercel URL (update this)
-]
-
-# In production, allow all origins for easier deployment
-# You can restrict this later by updating allowed_origins
+# Configure CORS - MUST be before routes.
+#
+# This used to be allow_origins=["*"] with allow_credentials=True. Starlette
+# answers a wildcard origin with the caller's own Origin header whenever
+# credentials are allowed, so that combination lets any website on the internet
+# read this API's responses with the visitor's cookies attached. The allow-list
+# is already configured (ALLOWED_ORIGINS, with localhost dev ports as the
+# default), so use it.
 app.add_middleware(
     CORSMiddleware,
-    allow_origins=["*"],  # Allow all origins (change to allowed_origins for stricter control)
+    allow_origins=settings.allowed_origins,
+    allow_origin_regex=r"https://[a-z0-9-]+\.vercel\.app",  # Vercel preview deployments
     allow_credentials=True,
     allow_methods=["*"],
     allow_headers=["*"],

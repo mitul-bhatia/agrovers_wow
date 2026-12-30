@@ -169,7 +169,7 @@ See [DEPLOY.md](DEPLOY.md) for detailed instructions.
 2. Import project on [Vercel](https://vercel.com)
 3. Set root directory to `frontend`
 4. Add environment variable:
-   - `VITE_API_BASE_URL=https://your-backend.onrender.com`
+   - `VITE_API_BASE_URL=https://agrovers-wow.onrender.com`
 5. Deploy!
 
 See [DEPLOY_FRONTEND.md](DEPLOY_FRONTEND.md) for detailed instructions.
@@ -194,7 +194,7 @@ LLM_PROVIDER=groq  # groq, gemini, or ollama
 VITE_API_BASE_URL=http://localhost:8001
 
 # Production (set in Vercel)
-VITE_API_BASE_URL=https://your-backend.onrender.com
+VITE_API_BASE_URL=https://agrovers-wow.onrender.com
 ```
 
 ## API Documentation
